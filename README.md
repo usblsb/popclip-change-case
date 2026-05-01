@@ -90,6 +90,8 @@ The first time you trigger the extension, macOS may prompt you to grant **Automa
 
 MIT — see [LICENSE](LICENSE).
 
-## Author
+## Credits
 
-Built by Juan Luis Martel.
+- **Idea, product direction & UX decisions** — [Juan Luis Martel](https://github.com/usblsb).
+- **Built with love using [Claude Code](https://claude.com/claude-code)** powered by **Claude Opus 4.7 (1M context)** — Anthropic's CLI for Claude. Claude wrote the shell action, the Python word splitter, the 21 case transformations and the AppleScript dialog wiring under Juan's supervision and review.
+- **Inspired by** the [Raycast Change Case extension](https://github.com/raycast/extensions/tree/main/extensions/change-case) and the [`change-case`](https://github.com/blakeembrey/change-case) JavaScript library by Blake Embrey.
