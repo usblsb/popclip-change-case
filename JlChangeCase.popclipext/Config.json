@@ -1,0 +1,16 @@
+{
+  "name": "JL Change Case",
+  "identifier": "com.jl.changecase",
+  "description": "Convert selected text to camelCase, snake_case, kebab-case, PascalCase and 17 more case styles. Pick one from a native macOS list.",
+  "icon": "symbol:textformat.abc",
+  "popclipVersion": 4069,
+  "actions": [
+    {
+      "title": "Change Case",
+      "interpreter": "bash",
+      "shell script file": "jl_changecase.sh",
+      "after": "paste-result",
+      "requirements": ["text"]
+    }
+  ]
+}
